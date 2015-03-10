@@ -7,8 +7,8 @@ Enfin, un service de visualisation cartographique sera proposé aux potentiels s
 
 ##### On peut décomposer le système en 3 parties :
 
-* Le serveur, hébergé à l’adresse orion-brest.com.
-* La marque ou encore bouée communicante. Celle-ci est composée d’une bouée sur laquelle est fixé un dispositif communiquant imperméable. Ce système comprend un smartphone Android, une batterie externe et un haut-parleur.
-* Le bateau où se situe le non-voyant. Il comporte aussi un smartphone Android.
+- Le serveur, hébergé à l’adresse orion-brest.com.
+- La marque ou encore bouée communicante. Celle-ci est composée d’une bouée sur laquelle est fixé un dispositif communiquant imperméable. Ce système comprend un smartphone Android, une batterie externe et un haut-parleur.
+- Le bateau où se situe le non-voyant. Il comporte aussi un smartphone Android.
 
    Notre projet consiste dans un premier temps à émettre des informations du bateau et de la marque vers le serveur et réciproquement. Ces informations sont diverses : coordonnées GPS, vitesse, fréquence d’émission etc. Dans un second temps, ces informations seront traitées du côté du serveur. Elles permettront alors de connaître la position et le mouvement des différents bateaux et bouées pendant une régate à l’aide d’une carte interactive.
