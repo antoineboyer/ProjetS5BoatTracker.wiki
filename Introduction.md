@@ -4,3 +4,15 @@ Le système permettra en outre d’activer un dispositif sonore sur la bouée af
 Enfin, un service de visualisation cartographique sera proposé aux potentiels spectateurs de la régate. 
  Le schéma ci-dessous présente les différentes parties de notre système et les connections entre chacune de celles-ci :
 [Schema global du système] (https://github.com/antoineboyer/ProjetS5Server/blob/master/ProjetS51%261/images/systeme.png)
+
+On peut décomposer le système en 3 parties :
+
+* Le serveur, hébergé à l’adresse orion-brest.com.
+* La marque ou encore bouée communicante. Celle-ci est composée d’une bouée sur laquelle est fixé un dispositif communiquant imperméable. Ce système comprend :	
+      o	un smartphone Android
+      o	Une batterie externe
+      o	Un haut-parleur
+* Le bateau où se situe le non-voyant. Il comporte aussi un smartphone Android.
+
+Notre projet consiste dans un premier temps à émettre des informations du bateau et de la marque vers le serveur et réciproquement. Ces informations sont diverses : coordonnées GPS, vitesse, fréquence d’émission etc. Dans un second temps, ces informations seront traitées du côté du serveur. Elles permettront alors de connaître la position et le mouvement des différents bateaux et bouées pendant une régate à l’aide d’une carte interactive.
+	
